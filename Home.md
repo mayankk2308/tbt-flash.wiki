@@ -4,7 +4,7 @@
 
 **tbt-flash.sh** enables flashing external GFX enclosures for the first time on macOS via EFI. To flash firmware, your system will restart. The script will provide directions as you execute it.
 
-## Please wait for first release.
+**Please wait for first release**.
 
 ## Disclaimer
 Flashing firmware inherently comes with risks and can render your eGFX enclosure inoperable. **Proceed with caution and at your risk**. I will not be responsible for any damage(s) to your system(s). By using this script, you acknowledge this disclaimer and [license](./LICENSE.md).
