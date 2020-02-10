@@ -51,7 +51,7 @@ ThorUtil.efi -u <UID> -fs \Firmware.bin -nb -noreset >a debug.log
 ```
 Use the `UID` you noted in Step 5 and the firmware you placed on the pen drive. Logs will be generated in `debug.log`.
 
-11. Share this log while [filing an issue](https://github.com/mayankk2308/tbt-flash/releases) on this repository.
+11. Share this log while [filing an issue](https://github.com/mayankk2308/tbt-flash/issues) on this repository.
 
 ## Credits
 EFI flashing and utility patching was a combined effort, with due credit to [@asotoshpalai](https://github.com/asutoshpalai). This project would not have been possible without him.
