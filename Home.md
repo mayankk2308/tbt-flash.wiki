@@ -31,7 +31,7 @@ This script does not modify macOS in any way, and only executes a modified EFI a
 ## Debugging via Manual Flash
 I have not had the chance to test exhaustively with a variety of Thunderbolt boards, so there might be cases where flashing just does not work. In this case, I require EFI logs for further debugging. To generate these logs, you need access to an EFI shell and a pen drive. To set up your environment:
 1. Install [rEFInd](http://www.rodsbooks.com/efi-bootloaders/installation.html).
-2. Add [Tianocore's EFI shell](https://github.com/tianocore/edk2/blob/UDK2018/ShellBinPkg/UefiShell/X64/Shell.efi) to [rEFInd tools](http://www.rodsbooks.com/efi-bootloaders/refind.html).
+2. Add [Tianocore's EDKII EFI shell](https://github.com/tianocore/edk2/blob/UDK2018/ShellBinPkg/UefiShell/X64/Shell.efi) to [rEFInd tools](http://www.rodsbooks.com/efi-bootloaders/refind.html).
 3. Generate a patched EFI flasher with **tbt-flash.sh** using the **Debug Flash** option.
 4. Format your pen drive to FAT32 using Disk Utility.
 5. Connect your eGPU, go to System Information > Thunderbolt, and note down it's **UID**. **Ensure that it is the UID of the enclosure and not of the Thunderbolt controller on your Mac**.
