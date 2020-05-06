@@ -24,7 +24,7 @@ Flashing firmware inherently comes with risks and can render your eGFX enclosure
 7. Choose **Flash eGFX** option. Follow instructions exactly as stated in the script.
 8. Script will require rebooting to flash firmware. You will see an Apple logo and progress bar while flashing occurs.
 
-This script does not modify macOS in any way, and only executes a modified EFI application to enable firmware flashing. It is expected that most users will use this tool infrequently, hence uninstalling the tool will completely remove all of its components.
+This script does not modify macOS in any way, and only executes a modified EFI application to enable firmware flashing. It is expected that most users will use this tool infrequently, hence uninstalling the tool will completely remove all of its components. You can re-enable System Integrity Protection once flashing is complete.
 
 ## Debugging via Manual Flash
 I have not had the chance to test exhaustively with a variety of Thunderbolt boards, so there might be cases where flashing just does not work. In this case, I require EFI logs for further debugging. To generate these logs, you need access to an EFI shell and a pen drive. To set up your environment:
