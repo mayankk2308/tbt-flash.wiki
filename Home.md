@@ -11,10 +11,10 @@ Flashing firmware inherently comes with risks and can render your eGFX enclosure
 1. Ensure you are running **macOS Catalina** or newer. macOS **10.15.5** or later requires **TBTFlash v1.0.2** or newer.
 2. Disable [System Integrity Protection](https://www.imore.com/how-turn-system-integrity-protection-macos).
 3. If on a T2 Mac, use [Startup Security Utility](https://support.apple.com/en-us/HT208198) to set system to ‘No Security’.
-3. Ensure you have access to a firmware (`.bin`) file for your eGFX enclosure.
-4. Remove GPU from your eGFX enclosure for best results.
-5. Remove the GPU from your enclosure and disconnect any other Thunderbolt devices.
-6. Run the following command in **Terminal** to install:
+4. Ensure you have access to a firmware (`.bin`) file for your eGFX enclosure.
+5. Remove GPU from your eGFX enclosure for best results.
+6. Remove the GPU from your enclosure and disconnect any other Thunderbolt devices.
+7. Run the following command in **Terminal** to install:
    ```sh
    curl -qLs $(curl -qLs https://bit.ly/39lD8mJ | grep '"browser_download_url":' | cut -d'"' -f4) > tbt-flash.sh; sh tbt-flash.sh; rm tbt-flash.sh
    ```
@@ -22,8 +22,8 @@ Flashing firmware inherently comes with risks and can render your eGFX enclosure
    ```sh
    tbt-flash
    ```
-7. Choose **Flash eGFX** option. Follow instructions exactly as stated in the script.
-8. Script will require rebooting to flash firmware. You will see an Apple logo and progress bar while flashing occurs.
+8. Choose **Flash eGFX** option. Follow instructions exactly as stated in the script.
+9. Script will require rebooting to flash firmware. You will see an Apple logo and progress bar while flashing occurs.
 
 This script does not modify macOS in any way, and only executes a modified EFI application to enable firmware flashing. It is expected that most users will use this tool infrequently, hence uninstalling the tool will completely remove all of its components. You can re-enable System Integrity Protection and boot security once flashing is complete.
 
