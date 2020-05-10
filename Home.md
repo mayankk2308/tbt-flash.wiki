@@ -8,7 +8,7 @@
 Flashing firmware inherently comes with risks and can render your eGFX enclosure inoperable. **Proceed with caution and at your risk**. I will not be responsible for any damage(s) to your system(s). By using this script, you acknowledge this disclaimer and [license](./LICENSE.md).
 
 ## Installation & Flashing
-1. Ensure you are running **macOS Catalina** or newer.
+1. Ensure you are running **macOS Catalina** or newer. macOS **10.15.5** or later requires **TBTFlash v1.0.2** or newer.
 2. Disable [System Integrity Protection](https://www.imore.com/how-turn-system-integrity-protection-macos).
 3. Ensure you have access to a firmware (`.bin`) file for your eGFX enclosure.
 4. Remove GPU from your eGFX enclosure for best results.
