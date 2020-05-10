@@ -10,6 +10,7 @@ Flashing firmware inherently comes with risks and can render your eGFX enclosure
 ## Installation & Flashing
 1. Ensure you are running **macOS Catalina** or newer. macOS **10.15.5** or later requires **TBTFlash v1.0.2** or newer.
 2. Disable [System Integrity Protection](https://www.imore.com/how-turn-system-integrity-protection-macos).
+3. If on a T2 Mac, use [Startup Security Utility](https://support.apple.com/en-us/HT208198) to set system to ‘No Security’.
 3. Ensure you have access to a firmware (`.bin`) file for your eGFX enclosure.
 4. Remove GPU from your eGFX enclosure for best results.
 5. Remove the GPU from your enclosure and disconnect any other Thunderbolt devices.
@@ -24,7 +25,7 @@ Flashing firmware inherently comes with risks and can render your eGFX enclosure
 7. Choose **Flash eGFX** option. Follow instructions exactly as stated in the script.
 8. Script will require rebooting to flash firmware. You will see an Apple logo and progress bar while flashing occurs.
 
-This script does not modify macOS in any way, and only executes a modified EFI application to enable firmware flashing. It is expected that most users will use this tool infrequently, hence uninstalling the tool will completely remove all of its components. You can re-enable System Integrity Protection once flashing is complete.
+This script does not modify macOS in any way, and only executes a modified EFI application to enable firmware flashing. It is expected that most users will use this tool infrequently, hence uninstalling the tool will completely remove all of its components. You can re-enable System Integrity Protection and boot security once flashing is complete.
 
 ## Debugging via Manual Flash
 I have not had the chance to test exhaustively with a variety of Thunderbolt boards, so there might be cases where flashing just does not work. In this case, I require EFI logs for further debugging. To generate these logs, you need access to an EFI shell and a pen drive. To set up your environment:
